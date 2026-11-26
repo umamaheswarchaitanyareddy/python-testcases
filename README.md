@@ -3,10 +3,10 @@
 **Repository name required by the assignment:** `Python-Activity-Based-Learning`
 
 ## Student details
-- Name: [Enter your full name]
-- Roll number: [Enter your roll number]
-- Branch: [Enter your branch]
-- Section: [Enter your section]
+- Name: [yaggonu uma maheswar chaitanya reddu]
+- Roll number: [N26V01A0366]
+- Branch: [CSE]
+- Section: [section-5]
 
 ## Selected case studies
 This repository contains 10 case studies selected from the faculty-provided list of 100:
